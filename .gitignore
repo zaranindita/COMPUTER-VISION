@@ -1,0 +1,18 @@
+# Ignore Python cache
+__pycache__/
+
+# Ignore trained models
+*.pth
+saved_models/
+
+# Ignore datasets
+data/
+dataset_split/
+frames/
+
+# Ignore images
+*.png
+
+# Ignore system files
+.DS_Store
+Thumbs.db
